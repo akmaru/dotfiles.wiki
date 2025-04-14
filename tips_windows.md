@@ -1,9 +1,7 @@
 # TIPS on Windows
-## Windows Terminal
+## [Windows Terminal](Windows Terminal](https://github.com/microsoft/terminal)
 
-ターミナルとしては[Windows Terminal](https://github.com/microsoft/terminal)を使うのが良い。
-
-### Microsoft Storeが制限されている & 管理者権限がない場合
+### Microsoft Storeが制限されている & 管理者権限がない場合のインストール方法
 [Microsoft Storeからダウンロードする方法が推奨されている](https://github.com/microsoft/terminal?tab=readme-ov-file#microsoft-store-recommended)が、特に組織管理下のWindowsを利用する場合には、この方法が取れない場合がある。その場合のinstall方法を下記に示しておく。
 
 #### 方法1. Package Manager経由でのinstall
