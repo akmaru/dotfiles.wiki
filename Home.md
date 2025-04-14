@@ -1,4 +1,4 @@
 Welcome to the dotfiles wiki!
 
 ## TIPS
-* Windows
+* [Windows](tips_windows)
